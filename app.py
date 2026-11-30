@@ -5,8 +5,7 @@ import pandas as pd
 import streamlit as st
 from transformers import pipeline
 
-# trocar pelo modelo do grupo quando o treinamento terminar
-MODELO = "pierreguillou/ner-bert-base-cased-pt-lenerbr"
+MODELO = "viniciuspaivals/bertimbau-ner-lener-br"
 
 # uma cor para cada classe do lener-br
 CORES = {
